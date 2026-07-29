@@ -1,0 +1,9 @@
+const data=[
+{role:'Head of People Strategy',text:'Steph demonstrates a hunger to learn, structured thinking, effective collaboration, and leadership without authority. She creates clarity, adapts her leadership style, and consistently delivers meaningful impact.'},
+{role:'Senior Manager, Orchestration (GTS)',text:'Steph consistently went above and beyond during GrabCentral 2.0, guiding the team, communicating clearly, and keeping the project on track while maintaining professionalism.'},
+{role:'Head, People Experience',text:'Her coordination across vendors and stakeholders, attention to detail, documentation, and growing assertiveness were instrumental in the project’s success.'},
+{role:'Head, Performance & Effectiveness',text:'Steph brought clarity to ambiguity, empowered teams to execute independently, and established structure that accelerated delivery.'},
+{role:'Head, People Strategy & Programs',text:'She excels in leadership, stakeholder management, communication, process improvement, and accountability while balancing empathy with assertiveness.'},
+{role:'Regional Program Manager',text:'Steph demonstrated exceptional collaboration, logical thinking, organizational skills, and ownership across complex cross-functional workflows.'},
+{role:'Senior Manager, Service Management Office',text:'Steph built trust with senior stakeholders, held vendors accountable, practiced empathy through hands-on engagement, and fostered transparency and excellence.'}
+];let i=0;const r=role,t=text,c=count,d=dots;function render(){r.textContent=data[i].role;t.textContent=data[i].text;c.textContent=`${i+1} / ${data.length}`;d.innerHTML='';data.forEach((_,x)=>{let s=document.createElement('span');if(x===i)s.className='a';d.appendChild(s);});}function next(){i=(i+1)%data.length;render()}function prev(){i=(i-1+data.length)%data.length;render()}render();
